@@ -1,6 +1,6 @@
 # Hi 👋, I'm Shubham Joshi  
 
-🚀 **Frontend-Focused Full Stack Developer** | 📱 **React Native Specialist** | 💻 **Web & Mobile Engineer**
+🚀 **Frontend-Focused Full Stack Developer** | 📱 **React Native Developer** | 💻 **Web & Mobile Engineer**
 
 I’m a passionate developer with **3+ years of experience** building scalable **web and mobile applications**.  
 I love creating smooth user experiences, clean UI, and reliable APIs.  
